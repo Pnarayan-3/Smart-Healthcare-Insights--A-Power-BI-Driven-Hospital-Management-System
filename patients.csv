@@ -1,0 +1,101 @@
+PatientID,Name,Age,Gender,AdmissionDate,DischargeDate,Department,Diagnosis,DoctorID
+P001,Patient_1,64,Male,2024-05-09,2024-05-11,Pediatrics,Stroke,D005
+P002,Patient_2,67,Male,2024-10-13,2024-10-15,Oncology,Cancer,D005
+P003,Patient_3,12,Male,2024-11-25,2024-11-27,Cardiology,Stroke,D007
+P004,Patient_4,38,Male,2024-04-20,2024-04-22,ICU,Fracture,D004
+P005,Patient_5,17,Female,2024-10-17,2024-10-25,Cardiology,Heart Disease,D005
+P006,Patient_6,56,Male,2024-10-25,2024-11-04,Neurology,Fracture,D002
+P007,Patient_7,34,Male,2024-06-08,2024-06-10,Neurology,Fever,D007
+P008,Patient_8,27,Male,2024-07-09,2024-07-19,Oncology,Heart Disease,D001
+P009,Patient_9,58,Female,2024-11-28,2024-11-30,General Medicine,Heart Disease,D003
+P010,Patient_10,52,Female,2024-04-17,2024-04-26,Oncology,Fracture,D007
+P011,Patient_11,35,Male,2024-07-26,2024-07-27,Oncology,Cancer,D002
+P012,Patient_12,79,Male,2024-12-17,2024-12-24,ICU,Fever,D001
+P013,Patient_13,13,Male,2024-05-04,2024-05-10,Pediatrics,Fracture,D007
+P014,Patient_14,2,Male,2024-11-24,2024-12-09,Oncology,Heart Disease,D006
+P015,Patient_15,76,Female,2024-03-30,2024-04-12,Neurology,Heart Disease,D007
+P016,Patient_16,57,Female,2024-02-13,2024-02-14,Neurology,Fever,D010
+P017,Patient_17,25,Female,2024-10-26,2024-10-28,General Medicine,Diabetes,D007
+P018,Patient_18,87,Male,2024-07-28,2024-08-04,Neurology,Heart Disease,D009
+P019,Patient_19,74,Female,2024-09-30,2024-10-01,Oncology,Diabetes,D003
+P020,Patient_20,88,Male,2024-03-22,2024-03-25,Orthopedics,Fracture,D006
+P021,Patient_21,18,Female,2024-12-11,2024-12-20,ICU,Stroke,D009
+P022,Patient_22,72,Male,2024-09-10,2024-09-19,Cardiology,Fracture,D001
+P023,Patient_23,11,Male,2024-10-11,2024-10-13,Orthopedics,Diabetes,D005
+P024,Patient_24,43,Male,2024-08-13,2024-08-19,General Medicine,Fracture,D002
+P025,Patient_25,9,Male,2024-01-10,2024-01-21,Pediatrics,Fever,D009
+P026,Patient_26,76,Male,2024-01-18,2024-01-29,Orthopedics,Diabetes,D008
+P027,Patient_27,60,Male,2024-01-06,2024-01-14,Neurology,Diabetes,D007
+P028,Patient_28,46,Male,2024-12-21,2024-12-22,Orthopedics,Diabetes,D010
+P029,Patient_29,31,Male,2024-09-01,2024-09-09,Neurology,COVID-19,D003
+P030,Patient_30,39,Male,2024-07-20,2024-08-03,Orthopedics,Diabetes,D003
+P031,Patient_31,29,Male,2024-11-26,2024-12-08,ICU,Diabetes,D008
+P032,Patient_32,51,Female,2024-07-25,2024-08-04,Pediatrics,Diabetes,D003
+P033,Patient_33,31,Female,2024-02-19,2024-02-22,General Medicine,Fever,D003
+P034,Patient_34,48,Female,2024-08-13,2024-08-18,Oncology,COVID-19,D003
+P035,Patient_35,69,Male,2024-01-03,2024-01-09,Oncology,Cancer,D001
+P036,Patient_36,89,Female,2024-06-16,2024-07-01,Oncology,Fever,D002
+P037,Patient_37,43,Female,2024-03-08,2024-03-10,Neurology,Cancer,D005
+P038,Patient_38,68,Male,2024-08-10,2024-08-20,Oncology,COVID-19,D004
+P039,Patient_39,25,Male,2024-03-15,2024-03-25,Cardiology,Fracture,D009
+P040,Patient_40,62,Male,2024-02-09,2024-02-11,Cardiology,Fracture,D003
+P041,Patient_41,88,Female,2024-07-21,2024-07-22,Oncology,Heart Disease,D004
+P042,Patient_42,70,Female,2024-10-30,2024-11-08,Neurology,Stroke,D007
+P043,Patient_43,42,Male,2024-11-13,2024-11-15,Cardiology,Heart Disease,D003
+P044,Patient_44,75,Male,2024-08-30,2024-09-02,Pediatrics,Cancer,D007
+P045,Patient_45,38,Female,2024-10-10,2024-10-20,Orthopedics,Cancer,D002
+P046,Patient_46,66,Female,2024-06-26,2024-07-01,General Medicine,Fracture,D004
+P047,Patient_47,62,Male,2024-05-10,2024-05-16,General Medicine,Diabetes,D005
+P048,Patient_48,9,Male,2024-04-15,2024-04-27,Pediatrics,Cancer,D003
+P049,Patient_49,68,Male,2024-03-19,2024-03-20,ICU,Heart Disease,D010
+P050,Patient_50,37,Male,2024-10-26,2024-11-08,ICU,Cancer,D009
+P051,Patient_51,5,Male,2024-10-01,2024-10-05,Pediatrics,Fracture,D004
+P052,Patient_52,50,Female,2024-12-12,2024-12-18,Pediatrics,Cancer,D003
+P053,Patient_53,59,Male,2024-09-04,2024-09-19,ICU,Cancer,D002
+P054,Patient_54,46,Female,2024-03-07,2024-03-19,ICU,Cancer,D005
+P055,Patient_55,17,Female,2024-10-21,2024-10-26,Neurology,Fever,D006
+P056,Patient_56,26,Male,2024-05-09,2024-05-17,Neurology,Diabetes,D006
+P057,Patient_57,2,Male,2024-02-20,2024-02-23,General Medicine,Fracture,D008
+P058,Patient_58,44,Male,2024-10-13,2024-10-27,General Medicine,Heart Disease,D008
+P059,Patient_59,84,Female,2024-08-19,2024-08-23,Pediatrics,COVID-19,D006
+P060,Patient_60,88,Male,2024-04-04,2024-04-07,Oncology,Heart Disease,D002
+P061,Patient_61,80,Male,2024-07-19,2024-07-20,Pediatrics,Stroke,D005
+P062,Patient_62,19,Male,2024-09-16,2024-09-29,ICU,Cancer,D005
+P063,Patient_63,55,Male,2024-07-05,2024-07-06,Cardiology,Diabetes,D008
+P064,Patient_64,4,Male,2024-02-16,2024-02-28,Cardiology,Fever,D002
+P065,Patient_65,4,Male,2024-04-11,2024-04-26,ICU,Heart Disease,D003
+P066,Patient_66,78,Male,2024-01-27,2024-02-03,Pediatrics,Heart Disease,D009
+P067,Patient_67,45,Female,2024-04-30,2024-05-03,Cardiology,Fever,D005
+P068,Patient_68,15,Female,2024-01-31,2024-02-03,ICU,Heart Disease,D009
+P069,Patient_69,82,Male,2024-12-16,2024-12-20,Neurology,Heart Disease,D001
+P070,Patient_70,38,Female,2024-10-05,2024-10-06,ICU,Heart Disease,D009
+P071,Patient_71,27,Female,2024-04-29,2024-05-07,General Medicine,COVID-19,D004
+P072,Patient_72,19,Male,2024-03-01,2024-03-03,Orthopedics,Fracture,D003
+P073,Patient_73,88,Female,2024-04-17,2024-04-24,Oncology,Stroke,D005
+P074,Patient_74,24,Male,2024-01-28,2024-02-10,ICU,Heart Disease,D004
+P075,Patient_75,76,Female,2024-03-13,2024-03-20,ICU,Stroke,D004
+P076,Patient_76,28,Female,2024-09-27,2024-10-06,Pediatrics,Heart Disease,D010
+P077,Patient_77,6,Male,2024-03-16,2024-03-23,General Medicine,Heart Disease,D007
+P078,Patient_78,87,Male,2024-05-30,2024-06-11,Orthopedics,Diabetes,D001
+P079,Patient_79,69,Female,2024-07-12,2024-07-22,Neurology,Heart Disease,D008
+P080,Patient_80,65,Female,2024-04-28,2024-04-29,Orthopedics,Stroke,D001
+P081,Patient_81,89,Male,2024-11-29,2024-12-06,Oncology,Fracture,D008
+P082,Patient_82,28,Male,2024-09-20,2024-10-02,General Medicine,Fracture,D004
+P083,Patient_83,4,Male,2024-05-31,2024-06-07,Pediatrics,Fever,D003
+P084,Patient_84,49,Female,2024-11-26,2024-11-28,Neurology,Cancer,D004
+P085,Patient_85,19,Female,2024-06-14,2024-06-15,Pediatrics,Fever,D006
+P086,Patient_86,21,Female,2024-03-17,2024-03-19,Pediatrics,Fracture,D006
+P087,Patient_87,24,Female,2024-05-30,2024-06-01,Cardiology,COVID-19,D007
+P088,Patient_88,18,Female,2024-10-02,2024-10-03,ICU,Heart Disease,D009
+P089,Patient_89,73,Male,2024-01-02,2024-01-07,Oncology,Diabetes,D006
+P090,Patient_90,37,Male,2024-02-19,2024-02-27,ICU,Cancer,D010
+P091,Patient_91,38,Female,2024-02-16,2024-03-01,Oncology,COVID-19,D002
+P092,Patient_92,33,Female,2024-11-13,2024-11-24,Cardiology,Cancer,D008
+P093,Patient_93,23,Male,2024-02-12,2024-02-23,Cardiology,COVID-19,D005
+P094,Patient_94,50,Female,2024-02-13,2024-02-14,Oncology,Fracture,D002
+P095,Patient_95,15,Male,2024-09-11,2024-09-12,General Medicine,Cancer,D001
+P096,Patient_96,29,Female,2024-03-09,2024-03-19,Pediatrics,Fracture,D003
+P097,Patient_97,40,Male,2024-10-15,2024-10-22,General Medicine,COVID-19,D004
+P098,Patient_98,54,Female,2024-11-13,2024-11-18,Neurology,Fracture,D004
+P099,Patient_99,47,Female,2024-09-08,2024-09-13,Neurology,Heart Disease,D004
+P100,Patient_100,75,Male,2024-08-09,2024-08-18,ICU,Heart Disease,D007
